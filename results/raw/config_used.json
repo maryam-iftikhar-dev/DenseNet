@@ -1,0 +1,65 @@
+{
+ "SMOKE": false,
+ "DATA_DIR": null,
+ "OUT_DIR": null,
+ "CHANNELS": [
+  "BCH1",
+  "KAU1",
+  "KAU2"
+ ],
+ "MODS": [
+  "BPSK",
+  "QPSK"
+ ],
+ "N_FFT": 4096,
+ "N_ACTIVE": 1024,
+ "N_PILOT": 256,
+ "N_CP": 256,
+ "FS": {
+  "BCH1": 20000,
+  "KAU1": 16000,
+  "KAU2": 16000
+ },
+ "SNRS": [
+  -10,
+  -5,
+  0,
+  5,
+  10,
+  15,
+  20
+ ],
+ "CONV": "circular",
+ "SNR_REF": "inband",
+ "FS_PASSBAND": 48000,
+ "BANDWIDTH": {
+  "BCH1": 5000,
+  "KAU1": 4000,
+  "KAU2": 4000
+ },
+ "N_ITER": 10,
+ "MAIN_FILE": 1,
+ "TRAIN_FRAC": 0.75,
+ "VAL_FRAC": 0.1,
+ "EPOCHS": 120,
+ "BATCH": 128,
+ "LR": 0.001,
+ "VAL_FREQ": 30,
+ "PATIENCE": 5,
+ "RUN_PILOT_SWEEP": true,
+ "PILOT_SWEEP": [
+  16,
+  32,
+  256
+ ],
+ "PILOT_SWEEP_CH": "BCH1",
+ "PILOT_SWEEP_MOD": "BPSK",
+ "RUN_UNSEEN": true,
+ "UNSEEN_MOD": "BPSK",
+ "UNSEEN_N_ITER": 4,
+ "PROTOCOLS": [
+  "paper",
+  "strict"
+ ],
+ "SEED": 0
+}

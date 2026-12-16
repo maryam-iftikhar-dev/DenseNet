@@ -1,0 +1,6 @@
+# WATERMARK channel files are not redistributed (download from FFI, see data/README.md)
+data/**/*.mat
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+/results_local/

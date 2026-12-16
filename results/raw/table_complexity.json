@@ -1,0 +1,17 @@
+[
+ {
+  "model": "FC-NN",
+  "params": 2427968,
+  "us_per_symbol": 2.75
+ },
+ {
+  "model": "DenseNet",
+  "params": 8531584,
+  "us_per_symbol": 55.18
+ },
+ {
+  "model": "DA-DenseNet (ours)",
+  "params": 19490,
+  "us_per_symbol": 107.73
+ }
+]
