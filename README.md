@@ -23,8 +23,7 @@ The authors did not release code; their models were built in MATLAB. Everything 
 DenseNet-UWA-OFDM-Channel-Estimation/
 ├── README.md
 ├── requirements.txt
-├── notebooks/
-│   └── uwa_densenet_kaggle.ipynb   # full pipeline, executed on Kaggle (outputs included)
+├── uwa_densenet_kaggle.ipynb # full pipeline, executed on Kaggle (outputs included)
 ├── src/
 │   ├── uwa_densenet.py             # same code as a plain script (cells marked with "# %%")
 │   └── make_notebook.py            # turns the script into the notebook
